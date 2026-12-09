@@ -171,7 +171,7 @@ const ProjectDetail: React.FC = () => {
                                 <>
                                     <img
                                         src={project.heroGallery[heroGalleryIndex]}
-                                        alt="Project Preview"
+                                        alt={`${project.title} preview`}
                                         className="absolute inset-0 w-full h-full object-cover"
                                         style={{ objectPosition: project.imageObjectPosition ?? 'center' }}
                                     />
@@ -194,7 +194,7 @@ const ProjectDetail: React.FC = () => {
                                     {heroRevealPhase === 'image' ? (
                                         <img
                                             src={project.image}
-                                            alt="Project Preview"
+                                            alt={`${project.title} preview`}
                                             className="absolute inset-0 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
                                             style={{ objectPosition: project.imageObjectPosition ?? 'center' }}
                                         />
@@ -245,7 +245,7 @@ const ProjectDetail: React.FC = () => {
                             ) : (
                                 <img
                                     src={project.image}
-                                    alt="Project Preview"
+                                    alt={`${project.title} preview`}
                                     className="absolute inset-0 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
                                     style={{ objectPosition: project.imageObjectPosition ?? 'center' }}
                                 />

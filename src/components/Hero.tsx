@@ -515,7 +515,7 @@ export default function Hero({ startAnimation = false }: HeroProps) {
             whileHover={{ scale: 1.1, rotate: 5 }}
             whileTap={{ scale: 0.95 }}
           >
-            <img src="/arrow.png" alt="Arrow pointing down-left" style={{ width: '100%', height: 'auto', cursor: 'pointer' }} />
+            <img src="/arrow.png" alt="" aria-hidden="true" style={{ width: '100%', height: 'auto', cursor: 'pointer' }} />
           </motion.div>
         </div>
 
@@ -535,7 +535,7 @@ export default function Hero({ startAnimation = false }: HeroProps) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ ...transitionSettings, delay: 0.9 }}
         >
-          <img src="/quote.png" alt="quote marks" style={{ width: 'auto', height: '36vh', objectFit: 'contain' }} />
+          <img src="/quote.png" alt="" aria-hidden="true" style={{ width: 'auto', height: '36vh', objectFit: 'contain' }} />
           <div
             className="quote-text-container"
             onMouseEnter={() => setIsQuoteHovered(true)}
